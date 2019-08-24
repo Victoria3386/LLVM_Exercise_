@@ -21,11 +21,11 @@ struct MBA : public llvm::BasicBlockPass {
   // analyses passes and build dependencies on demand.
   // The value does not matter.
   static char ID;
-  RandomNumberGenerator RNG;
-
+  MBA() : BasicBlockPass(ID), RNG(nullptr) {}
   bool runOnBasicBlock(llvm::BasicBlock &BB) override;
   bool doInitialization(llvm::Module &M) override;
-  MBA() : BasicBlockPass(ID), RNG(nullptr) {}
+
+  RandomNumberGenerator RNG;
 };
 } // namespace lt
 
