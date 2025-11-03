@@ -2,41 +2,52 @@
 # ======================================================
 set(LLVM_TUTOR_PLUGINS
     StaticCallCounter
-    DynamicCallCounter
+#    DynamicCallCounter
     FindFCmpEq
     ConvertFCmpEq
-    InjectFuncCall
+#    InjectFuncCall
     MBAAdd
     MBASub
     RIV
-    DuplicateBB
+#    DuplicateBB
     OpcodeCounter
     MergeBB
-    )
+    DefUseChains
+    LoopInfoExample
+    SimpleLICM
+    AffineRecurrence
+    DerivedInductionVar
+  )
 
 set(StaticCallCounter_SOURCES
   StaticCallCounter.cpp)
-set(DynamicCallCounter_SOURCES
-  DynamicCallCounter.cpp)
+#set(DynamicCallCounter_SOURCES
+#  DynamicCallCounter.cpp)
 set(FindFCmpEq_SOURCES
   FindFCmpEq.cpp)
 set(ConvertFCmpEq_SOURCES
   ConvertFCmpEq.cpp)
-set(InjectFuncCall_SOURCES
-  InjectFuncCall.cpp)
+#set(InjectFuncCall_SOURCES
+#  InjectFuncCall.cpp)
 set(MBAAdd_SOURCES
   MBAAdd.cpp)
 set(MBASub_SOURCES
   MBASub.cpp)
 set(RIV_SOURCES
   RIV.cpp)
-set(DuplicateBB_SOURCES
-  DuplicateBB.cpp)
+#set(DuplicateBB_SOURCES
+#  DuplicateBB.cpp)
 set(OpcodeCounter_SOURCES
   OpcodeCounter.cpp)
 set(MergeBB_SOURCES
   MergeBB.cpp)
-
+set(DefUseChains_SOURCES
+  DefUseChains.cpp)
+set(LoopInfoExample_SOURCES
+  LoopInfoExample.cpp)
+set(SimpleLICM_SOURCES SimpleLICM.cpp)
+set(AffineRecurrence_SOURCES AffineRecurrence.cpp)
+set(DerivedInductionVar_SOURCES DerivedInductionVar.cpp)
 # CONFIGURE THE PLUGIN LIBRARIES
 # ==============================
 foreach( plugin ${LLVM_TUTOR_PLUGINS} )
